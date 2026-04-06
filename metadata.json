@@ -1,0 +1,5 @@
+{
+  "name": "PPT Study & Generator",
+  "description": "Upload PowerPoint files to analyze their content and generate new presentations using AI.",
+  "requestFramePermissions": []
+}
